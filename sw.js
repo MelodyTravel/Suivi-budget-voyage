@@ -1,7 +1,7 @@
 // Service worker : met l'application en cache pour l'utiliser sans Internet.
 // Les données (IndexedDB) ne sont jamais touchées par ce fichier.
 // Quand tu modifies un fichier de l'app, change CACHE_VERSION pour forcer la mise à jour.
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v4';
 const CACHE_NAME = 'depenses-voyage-' + CACHE_VERSION;
 const APP_FILES = [
   './',
@@ -13,7 +13,12 @@ const APP_FILES = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_FILES)).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME)
+      .then((cache) => Promise.all(APP_FILES.map((u) =>
+        // cache: 'reload' contourne le cache HTTP du navigateur pour récupérer la vraie dernière version
+        fetch(new Request(u, {cache: 'reload'})).then((res) => { if (!res.ok) throw new Error(u); return cache.put(u, res); })
+      )))
+      .then(() => self.skipWaiting())
   );
 });
 
