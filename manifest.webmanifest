@@ -1,7 +1,7 @@
 {
-  "name": "Dépenses de voyage",
-  "short_name": "Dépenses",
-  "description": "Suivi de dépenses de voyage, 100 % local et hors ligne.",
+  "name": "Organisation Voyage",
+  "short_name": "Organisation Voyage",
+  "description": "Organisation Voyage : dépenses, planning, calendrier et to do, 100 % local et hors ligne.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
@@ -11,9 +11,29 @@
   "background_color": "#0F5E5C",
   "theme_color": "#0F5E5C",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

@@ -1,7 +1,7 @@
 // Service worker : met l'application en cache pour l'utiliser sans Internet.
 // Les données (IndexedDB) ne sont jamais touchées par ce fichier.
 // Quand tu modifies un fichier de l'app, change CACHE_VERSION pour forcer la mise à jour.
-const CACHE_VERSION = 'v6';
+const CACHE_VERSION = 'v8';
 const CACHE_NAME = 'depenses-voyage-' + CACHE_VERSION;
 const APP_FILES = [
   './',
